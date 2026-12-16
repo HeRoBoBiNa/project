@@ -1,0 +1,420 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#100e0c">
+    <title>SIGNAL — студия звукозаписи в Москве</title>
+    <meta
+      name="description"
+      content="Запись вокала и инструментов, аранжировка, сведение и мастеринг в студии SIGNAL. Послушайте работы, посмотрите цены и выберите время сессии.">
+    <link rel="icon" href="assets/mark.svg">
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <symbol id="up" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14" /></symbol>
+      <symbol id="right" viewBox="0 0 24 24"><path d="M2 12h19m-8-8 8 8-8 8" /></symbol>
+      <symbol id="down" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7" /></symbol>
+      <symbol id="play" viewBox="0 0 24 24">
+        <path
+          fill="currentColor"
+          stroke="none"
+          d="M6 4a1 1 0 0 1 1.5-.9l13 8a1 1 0 0 1 0 1.8l-13 8A1 1 0 0 1 6 20z"
+        />
+      </symbol>
+    </svg>
+    <header id="top">
+      <div class="scenes" aria-hidden="true">
+        <img class="active" src="assets/studio.webp" alt="" fetchpriority="high">
+        <img src="assets/room0.webp" alt="">
+        <img src="assets/room3.webp" alt="">
+        <video muted autoplay loop playsinline preload="metadata" src="assets/video.mp4"></video>
+      </div>
+      <div class="wrap head">
+        <a class="brand" href="#top">
+          <img src="assets/mark.svg" alt="">
+          SIGNAL
+        </a>
+        <button id="burger" aria-controls="nav" aria-expanded="false" aria-label="Меню"><span></span></button>
+        <nav id="nav" aria-label="Главное меню">
+          <div class="drop">
+            <button id="toggle" aria-expanded="false" aria-controls="sub">
+              Услуги
+              <svg><use href="#down" /></svg>
+            </button>
+            <div id="sub" hidden>
+              <a href="#record">Звукозапись</a>
+              <a href="#mix">Сведение и мастеринг</a>
+              <a href="#prod">Продакшн</a>
+            </div>
+          </div>
+          <a href="#studio">О студии</a>
+          <a href="#works">Работы</a>
+          <a href="#prices">Цены</a>
+          <a href="#team">Команда</a>
+          <a href="#contacts">Контакты</a>
+        </nav>
+        <a class="pill outline" href="#contacts">
+          Записаться
+          <svg><use href="#up" /></svg>
+        </a>
+      </div>
+      <div class="wrap hero">
+        <div class="tag">
+          <i></i>
+          Москва &nbsp; / &nbsp; Ежедневно с 10 до 23
+        </div>
+        <h1>
+          Студия
+          <br>
+          звукозаписи<span>.</span>
+        </h1>
+        <p>
+          Записываем вокал и инструменты, создаём
+          <br class="wide">
+          аранжировки и сводим треки для релиза.
+        </p>
+        <div class="actions">
+          <a class="pill" href="#contacts">
+            Записаться на сессию
+            <svg><use href="#up" /></svg>
+          </a>
+          <a class="listen" href="#works">
+            <span class="circle">
+              <svg><use href="#play" /></svg>
+            </span>
+            Послушать работы
+          </a>
+        </div>
+      </div>
+      <div class="wrap controls">
+        <div class="counter">
+          <b id="slide">01</b>
+          <span><i></i></span>
+          03
+        </div>
+        <div class="arrows">
+          <button
+            class="circle"
+            id="motion"
+            aria-label="Приостановить фон"
+            title="Приостановить фон"
+          ></button>
+          <button class="circle prev" aria-label="Предыдущий кадр">
+            <svg><use href="#right" /></svg>
+          </button>
+          <button class="circle next" aria-label="Следующий кадр">
+            <svg><use href="#right" /></svg>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main>
+      <section class="wrap block" id="services">
+        <div class="heading">
+          <h2>Услуги</h2>
+          <a href="#prices">
+            Все цены
+            <svg><use href="#up" /></svg>
+          </a>
+        </div>
+        <div class="cards">
+          <article id="record">
+            <img src="assets/room0.webp" alt="Студийный микрофон с поп-фильтром">
+            <h3>Звукозапись</h3>
+            <p>
+              Подберём микрофон под ваш голос или инструмент. Запишем несколько дублей и соберём из них лучший
+              вариант.
+            </p>
+            <a data-service="Запись" href="#contacts">
+              от 2 000 ₽ / час
+              <svg><use href="#up" /></svg>
+            </a>
+          </article>
+          <article id="mix">
+            <img src="assets/room1.webp" alt="Аналоговый микшерный пульт">
+            <h3>Сведение и мастеринг</h3>
+            <p>Настроим баланс дорожек, добавим объём и подготовим мастер для стриминговых площадок.</p>
+            <a data-service="Сведение и мастеринг" href="#contacts">
+              от 8 000 ₽ / трек
+              <svg><use href="#up" /></svg>
+            </a>
+          </article>
+          <article id="prod">
+            <img src="assets/room2.webp" alt="Музыкант играет на синтезаторе">
+            <h3>Продакшн</h3>
+            <p>
+              Начнём с мелодии из диктофона или чернового бита. Напишем партии инструментов и соберём
+              аранжировку.
+            </p>
+            <a data-service="Продакшн" href="#contacts">
+              от 15 000 ₽ / трек
+              <svg><use href="#up" /></svg>
+            </a>
+          </article>
+        </div>
+      </section>
+      <section class="dark" id="studio">
+        <div class="wrap block split">
+          <img
+            class="live"
+            src="assets/room3.webp"
+            alt="Зал с ударной установкой и гитарой в студии SIGNAL"
+            loading="lazy">
+          <div>
+            <h2>О студии</h2>
+            <p>
+              В SIGNAL можно записать первую песню или целый альбом. В тон-зале хватит места для группы из
+              пяти человек. Для тихих вокальных партий есть отдельная кабина.
+            </p>
+            <p>
+              В аппаратной слушаем дубли на мониторах и в наушниках. Если вы в другом городе, присылайте
+              дорожки для сведения онлайн.
+            </p>
+            <div class="facts">
+              <div>
+                <strong>65 м²</strong>
+                площадь
+              </div>
+              <div>
+                <strong>3</strong>
+                комнаты
+              </div>
+              <div>
+                <strong>2018</strong>
+                год открытия
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="works" class="wrap block">
+        <h2>Наши работы</h2>
+        <div class="tracks">
+          <div>
+            <b>Тёплый ток</b>
+            <span>Lo-fi · 96 BPM</span>
+            <audio controls preload="metadata" src="assets/demo0.mp3" aria-label="Тёплый ток"></audio>
+          </div>
+          <div>
+            <b>После полуночи</b>
+            <span>House · 121 BPM</span>
+            <audio controls preload="metadata" src="assets/demo1.mp3" aria-label="После полуночи"></audio>
+          </div>
+          <div>
+            <b>Окна напротив</b>
+            <span>Chillout · 80 BPM</span>
+            <audio controls preload="metadata" src="assets/demo2.mp3" aria-label="Окна напротив"></audio>
+          </div>
+        </div>
+      </section>
+      <section id="prices" class="wrap block lined">
+        <h2>Цены</h2>
+        <div class="rates">
+          <a href="#contacts" data-service="Запись">
+            Запись с инженером
+            <b>2 000 ₽ / час</b>
+            <svg><use href="#up" /></svg>
+          </a>
+          <a href="#contacts" data-service="Сессия на 4 часа">
+            Сессия на 4 часа
+            <b>7 000 ₽</b>
+            <svg><use href="#up" /></svg>
+          </a>
+          <a href="#contacts" data-service="Мастеринг">
+            Мастеринг
+            <b>от 2 500 ₽ / трек</b>
+            <svg><use href="#up" /></svg>
+          </a>
+          <a href="#contacts" data-service="Сведение и мастеринг">
+            Сведение и мастеринг
+            <b>от 8 000 ₽ / трек</b>
+            <svg><use href="#up" /></svg>
+          </a>
+          <a href="#contacts" data-service="Продакшн">
+            Продакшн
+            <b>от 15 000 ₽ / трек</b>
+            <svg><use href="#up" /></svg>
+          </a>
+        </div>
+        <p>В стоимость сведения входят две серии правок. Точную цену согласуем после прослушивания демо.</p>
+      </section>
+      <section class="wrap block lined" id="team">
+        <h2>Команда</h2>
+        <div class="cards">
+          <article>
+            <img loading="lazy" src="assets/person0.webp" alt="Михаил Громов">
+            <h3>Михаил Громов</h3>
+            <p>Звукорежиссёр · запись и сведение</p>
+          </article>
+          <article>
+            <img loading="lazy" src="assets/person1.webp" alt="Анна Миронова">
+            <h3>Анна Миронова</h3>
+            <p>Продюсер · аранжировки и вокал</p>
+          </article>
+          <article>
+            <img loading="lazy" src="assets/person2.webp" alt="Илья Озеров">
+            <h3>Илья Озеров</h3>
+            <p>Инженер мастеринга</p>
+          </article>
+        </div>
+      </section>
+      <section class="dark" id="reviews">
+        <div class="wrap block">
+          <div class="heading">
+            <h2>Отзывы</h2>
+            <div class="arrows">
+              <button class="circle prev" aria-label="Предыдущий отзыв">
+                <svg><use href="#right" /></svg>
+              </button>
+              <button class="circle next" aria-label="Следующий отзыв">
+                <svg><use href="#right" /></svg>
+              </button>
+            </div>
+          </div>
+          <div aria-live="polite">
+            <blockquote>
+              «Первый раз пела в студии и очень волновалась. Аня оставила меня в наушниках с минусом, пока я
+              не освоилась. В песню в итоге попал второй дубль».
+              <cite>Лера · вокалистка</cite>
+            </blockquote>
+            <blockquote hidden>
+              «Мы хотели записаться всей группой, чтобы сохранить концертную энергию. За четыре часа сыграли
+              три песни и уехали с черновыми миксами».
+              <cite>Группа «Линии» · инди-рок</cite>
+            </blockquote>
+            <blockquote hidden>
+              «Отправил дорожки из дома. На первом прослушивании понял, что бас наконец слышно даже из
+              динамика телефона. Поправили только припев».
+              <cite>Саша Ким · битмейкер</cite>
+            </blockquote>
+          </div>
+        </div>
+      </section>
+      <section class="wrap block split" id="faq">
+        <h2>Частые вопросы</h2>
+        <div>
+          <details>
+            <summary>Как подготовиться к записи?</summary>
+            <p>
+              Пришлите минус в WAV, текст и пример звучания, которое вам нравится. Перед сессией распойтесь и
+              возьмите воду.
+            </p>
+          </details>
+          <details>
+            <summary>Можно прийти без опыта?</summary>
+            <p>
+              Да. Инженер покажет, как работать с микрофоном, настроит наушники и поможет записать песню по
+              частям.
+            </p>
+          </details>
+          <details>
+            <summary>Сколько времени нужно на песню?</summary>
+            <p>
+              Для вокала под готовый минус обычно хватает двух часов. Для записи живой группы рекомендуем от
+              четырёх часов.
+            </p>
+          </details>
+          <details>
+            <summary>Как я получу готовую запись?</summary>
+            <p>
+              После сессии пришлём ссылку на исходные дорожки и черновой микс. Если заказали мастеринг,
+              добавим WAV и MP3 для прослушивания.
+            </p>
+          </details>
+          <details>
+            <summary>Как забронировать время?</summary>
+            <p>
+              Оставьте в заявке удобную дату. Мы уточним свободные часы и подтвердим запись по электронной
+              почте.
+            </p>
+          </details>
+        </div>
+      </section>
+      <section class="dark" id="contacts">
+        <div class="wrap block split">
+          <div>
+            <h2>
+              Записаться
+              <br>
+              на сессию<span>.</span>
+            </h2>
+            <p>
+              Расскажите о треке и укажите удобную дату.
+              <br>
+              Ответим по электронной почте.
+            </p>
+            <address>
+              Москва, м. Электрозаводская
+              <br>
+              Ежедневно с 10:00 до 23:00
+            </address>
+          </div>
+          <form action="https://formcarry.com/s/vkDz-NshZhl" method="post">
+            <label>
+              Имя
+              <input
+                name="name"
+                autocomplete="name"
+                maxlength="80"
+                required
+                pattern=".*\S.*"
+                placeholder="Как к вам обращаться?">
+            </label>
+            <label>
+              Электронная почта
+              <input
+                type="email"
+                name="email"
+                autocomplete="email"
+                placeholder="name@example.com"
+                maxlength="150"
+                required>
+            </label>
+            <label>
+              Услуга
+              <select name="service">
+                <option>Запись</option>
+                <option>Сессия на 4 часа</option>
+                <option>Мастеринг</option>
+                <option>Сведение и мастеринг</option>
+                <option>Продакшн</option>
+                <option>Нужна консультация</option>
+              </select>
+            </label>
+            <label>
+              О проекте
+              <textarea
+                name="message"
+                rows="3"
+                maxlength="2000"
+                placeholder="Что хотите записать и когда?"
+              ></textarea>
+            </label>
+            <label class="agree">
+              <input type="checkbox" name="consent" required>
+              Согласен на обработку данных для ответа на заявку через Formcarry
+            </label>
+            <button type="submit" class="pill">
+              Отправить заявку
+              <svg><use href="#up" /></svg>
+            </button>
+            <div role="status"></div>
+          </form>
+        </div>
+      </section>
+    </main>
+    <footer class="dark">
+      <div class="wrap">
+        <a class="brand" href="#top">
+          <img src="assets/mark.svg" alt="">
+          SIGNAL
+        </a>
+        <small>© 2026 SIGNAL · Учебный проект</small>
+        <a href="#top">Наверх ↑</a>
+      </div>
+    </footer>
+  </body>
+</html>
